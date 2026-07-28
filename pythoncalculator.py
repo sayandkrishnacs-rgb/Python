@@ -1,4 +1,4 @@
-# Python Calculator
+# Python Calculator Version 1
 
 print("Welcome to the Calculator")
 num1 = float(input("Enter your first number: "))
