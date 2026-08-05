@@ -41,3 +41,7 @@ fruits = ("apple", "banana", "cherry")
 #  print(help(fruits)) # description of all the functions
 #  print(len(fuits))
 #  print("pineapple" in fruits)
+
+
+
+
